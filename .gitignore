@@ -1,0 +1,15 @@
+# Track only the reviewed release files at the repository root.
+/*
+!/.gitignore
+!/README.md
+!/train.py
+!/encoders.py
+!/runtime.py
+!/native_cancer_mp_pipeline.py
+!/native_two_phase_dataset.py
+!/native_multiseq_dataset.py
+!/native_float32_cache.py
+!/mp_privileged_text_alignment_cv.py
+!/requirements.txt
+!/requirements-torch.txt
+!/run_training.sh
